@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11520.95 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoPlanUI", "AutoPlanUI.csproj", "{FF6A365E-3E46-4CA4-85BB-86D1BDEE2E4A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF6A365E-3E46-4CA4-85BB-86D1BDEE2E4A}.Debug|x64.ActiveCfg = Debug|x64
+		{FF6A365E-3E46-4CA4-85BB-86D1BDEE2E4A}.Debug|x64.Build.0 = Debug|x64
+		{FF6A365E-3E46-4CA4-85BB-86D1BDEE2E4A}.Release|x64.ActiveCfg = Release|x64
+		{FF6A365E-3E46-4CA4-85BB-86D1BDEE2E4A}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4DDB2AEE-07C0-40B4-9DB1-FF01DE302A58}
+	EndGlobalSection
+EndGlobal
